@@ -1,0 +1,59 @@
+{
+  "configurations": [
+    {
+      "name": "Arduino",
+      "includePath": [
+        "f:\\_DATA\\Boris\\Jeep\\libraries/**",
+        "F:\\_DATA\\Boris\\4L60ePaddleShifters/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\mega/**",
+        "f:\\_DATA\\Boris\\Jeep\\libraries\\U8g2\\src/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\SPI\\src/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src/**"
+      ],
+      "forcedInclude": [
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Arduino.h"
+      ],
+      "compilerPath": "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+      "compilerArgs": [
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "-c",
+        "-g",
+        "-Os",
+        "-w",
+        "-std=gnu++11",
+        "-fpermissive",
+        "-fno-exceptions",
+        "-ffunction-sections",
+        "-fdata-sections",
+        "-fno-threadsafe-statics",
+        "-Wno-error=narrowing",
+        "-MMD",
+        "-flto",
+        "-mmcu=atmega2560",
+        "-DF_CPU=16000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_AVR_MEGA2560",
+        "-DARDUINO_ARCH_AVR",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\mega",
+        "-If:\\_DATA\\Boris\\Jeep\\libraries\\U8g2\\src",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\SPI\\src",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src",
+        "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\sketch\\4L60ePaddleShifters.ino.cpp",
+        "-o",
+        "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\sketch\\4L60ePaddleShifters.ino.cpp.o"
+      ],
+      "defines": [
+        "F_CPU=16000000L",
+        "ARDUINO=10607",
+        "ARDUINO_AVR_MEGA2560",
+        "ARDUINO_ARCH_AVR",
+        "USBCON"
+      ],
+      "cStandard": "c17",
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}

@@ -1,0 +1,3 @@
+u8x8_d_hd44102.o: \
+ f:\_DATA\Boris\Jeep\libraries\U8g2\src\clib\u8x8_d_hd44102.c \
+ f:\_DATA\Boris\Jeep\libraries\U8g2\src\clib\u8x8.h
