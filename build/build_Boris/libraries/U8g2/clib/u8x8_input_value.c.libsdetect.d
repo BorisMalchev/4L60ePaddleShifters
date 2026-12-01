@@ -1,0 +1,3 @@
+u8x8_input_value.o: \
+ C:\Users\Boris\Documents\Arduino\libraries\U8g2\src\clib\u8x8_input_value.c \
+ C:\Users\Boris\Documents\Arduino\libraries\U8g2\src\clib\u8x8.h

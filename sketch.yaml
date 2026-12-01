@@ -1,0 +1,15 @@
+profiles:
+  Boris:
+    fqbn: arduino:avr:mega:cpu=atmega2560
+    platforms:
+      - platform: arduino:avr (1.8.8)
+    libraries:
+      - dir: C:\Users\Boris\Documents\Arduino\libraries\U8g2
+      - dir: C:\Users\Boris\Documents\Arduino\libraries\DallasTemperature
+      - dir: C:\Users\Boris\Documents\Arduino\libraries\OneWire
+    port: COM7
+    port_config:
+      baudrate: "115200"
+      bits: "8"
+      parity: none
+      stop_bits: one

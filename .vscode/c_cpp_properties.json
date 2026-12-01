@@ -3,20 +3,22 @@
     {
       "name": "Arduino",
       "includePath": [
-        "f:\\_DATA\\Boris\\Jeep\\libraries/**",
+        "f:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\libraries/**",
         "F:\\_DATA\\Boris\\4L60ePaddleShifters/**",
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino/**",
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\mega/**",
-        "f:\\_DATA\\Boris\\Jeep\\libraries\\U8g2\\src/**",
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\SPI\\src/**",
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src/**"
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\cores\\arduino/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\variants\\mega/**",
+        "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\DallasTemperature/**",
+        "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\OneWire/**",
+        "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\U8g2\\src/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\SPI\\src/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\Wire\\src/**"
       ],
       "forcedInclude": [
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino\\Arduino.h"
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\cores\\arduino\\Arduino.h"
       ],
-      "compilerPath": "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+      "compilerPath": "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr-gcc_7.3.0-atmel3.6.1-arduino7_fc423089e09cfcab/bin/avr-g++",
       "compilerArgs": [
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\tools\\avr-gcc\\7.3.0-atmel3.6.1-arduino7/bin/avr-g++",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr-gcc_7.3.0-atmel3.6.1-arduino7_fc423089e09cfcab/bin/avr-g++",
         "-c",
         "-g",
         "-Os",
@@ -35,14 +37,16 @@
         "-DARDUINO=10607",
         "-DARDUINO_AVR_MEGA2560",
         "-DARDUINO_ARCH_AVR",
-        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\cores\\arduino",
-        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\variants\\mega",
-        "-If:\\_DATA\\Boris\\Jeep\\libraries\\U8g2\\src",
-        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\SPI\\src",
-        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\packages\\arduino\\hardware\\avr\\1.8.8\\libraries\\Wire\\src",
-        "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\sketch\\4L60ePaddleShifters.ino.cpp",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\cores\\arduino",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\variants\\mega",
+        "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\DallasTemperature",
+        "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\OneWire",
+        "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\U8g2\\src",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\SPI\\src",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\Wire\\src",
+        "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\build_Boris\\sketch\\4L60ePaddleShifters.ino.cpp",
         "-o",
-        "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\sketch\\4L60ePaddleShifters.ino.cpp.o"
+        "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\build_Boris\\sketch\\4L60ePaddleShifters.ino.cpp.o"
       ],
       "defines": [
         "F_CPU=16000000L",

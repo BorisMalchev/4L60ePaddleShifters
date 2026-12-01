@@ -1,0 +1,21 @@
+#line 1 "F:\\_DATA\\Boris\\4L60ePaddleShifters\\.vscode\\arduino.json"
+{
+  "schemaVersion": 1,
+  "port": "COM7",
+  "configuration": "cpu=atmega2560",
+  "output": "build",
+  "board": "arduino:avr:mega",
+  "programmer": "arduinoasisp",
+  "useProgrammer": false,
+  "optimize_for_debug": false,
+  "configurationRequired": true,
+  "compile_profile": "Boris",
+  "monitorPortSettings": {
+    "port": "COM7",
+    "baudRate": 115200,
+    "lineEnding": "\r\n",
+    "dataBits": 8,
+    "parity": "none",
+    "stopBits": "one"
+  }
+}
