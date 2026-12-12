@@ -7,6 +7,9 @@ profiles:
       - dir: C:\Users\Boris\Documents\Arduino\libraries\U8g2
       - dir: C:\Users\Boris\Documents\Arduino\libraries\DallasTemperature
       - dir: C:\Users\Boris\Documents\Arduino\libraries\OneWire
+      - dir: C:\Users\Boris\Documents\Arduino\libraries\Adafruit_MPU6050
+      - dir: C:\Users\Boris\Documents\Arduino\libraries\Adafruit_Unified_Sensor
+      - dir: C:\Users\Boris\Documents\Arduino\libraries\Adafruit_BusIO
     port: COM7
     port_config:
       baudrate: "115200"

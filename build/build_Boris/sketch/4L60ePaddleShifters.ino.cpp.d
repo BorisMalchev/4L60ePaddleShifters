@@ -11,8 +11,17 @@ F:\_DATA\Boris\4L60ePaddleShifters\build\build_Boris\sketch\4L60ePaddleShifters.
  C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\cores\arduino/USBAPI.h \
  C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\cores\arduino/Arduino.h \
  C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\variants\mega/pins_arduino.h \
- C:\Users\Boris\Documents\Arduino\libraries\U8g2\src/U8g2lib.h \
+ C:\Users\Boris\Documents\Arduino\libraries\Adafruit_MPU6050/Adafruit_MPU6050.h \
+ C:\Users\Boris\Documents\Arduino\libraries\Adafruit_BusIO/Adafruit_BusIO_Register.h \
+ C:\Users\Boris\Documents\Arduino\libraries\Adafruit_BusIO/Adafruit_GenericDevice.h \
+ C:\Users\Boris\Documents\Arduino\libraries\Adafruit_BusIO/Adafruit_I2CDevice.h \
+ C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\libraries\Wire\src/Wire.h \
+ C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\cores\arduino/Stream.h \
+ C:\Users\Boris\Documents\Arduino\libraries\Adafruit_BusIO/Adafruit_SPIDevice.h \
+ C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\libraries\SPI\src/SPI.h \
+ C:\Users\Boris\Documents\Arduino\libraries\Adafruit_Unified_Sensor/Adafruit_Sensor.h \
  C:\Users\Boris\AppData\Local\Arduino15\internal\arduino_avr_1.8.8_a345a73f10f468fe\cores\arduino/Print.h \
+ C:\Users\Boris\Documents\Arduino\libraries\U8g2\src/U8g2lib.h \
  C:\Users\Boris\Documents\Arduino\libraries\U8g2\src/U8x8lib.h \
  C:\Users\Boris\Documents\Arduino\libraries\U8g2\src/clib/u8x8.h \
  C:\Users\Boris\Documents\Arduino\libraries\U8g2\src/clib/u8g2.h \

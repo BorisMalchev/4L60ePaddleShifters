@@ -7,11 +7,14 @@
         "F:\\_DATA\\Boris\\4L60ePaddleShifters/**",
         "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\cores\\arduino/**",
         "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\variants\\mega/**",
+        "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\Adafruit_BusIO/**",
+        "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\Adafruit_MPU6050/**",
+        "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\Adafruit_Unified_Sensor/**",
         "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\DallasTemperature/**",
         "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\OneWire/**",
         "C:\\Users\\Boris\\Documents\\Arduino\\libraries\\U8g2\\src/**",
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\SPI\\src/**",
-        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\Wire\\src/**"
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\Wire\\src/**",
+        "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\SPI\\src/**"
       ],
       "forcedInclude": [
         "C:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\cores\\arduino\\Arduino.h"
@@ -39,11 +42,14 @@
         "-DARDUINO_ARCH_AVR",
         "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\cores\\arduino",
         "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\variants\\mega",
+        "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\Adafruit_BusIO",
+        "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\Adafruit_MPU6050",
+        "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\Adafruit_Unified_Sensor",
         "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\DallasTemperature",
         "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\OneWire",
         "-IC:\\Users\\Boris\\Documents\\Arduino\\libraries\\U8g2\\src",
-        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\SPI\\src",
         "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\Wire\\src",
+        "-IC:\\Users\\Boris\\AppData\\Local\\Arduino15\\internal\\arduino_avr_1.8.8_a345a73f10f468fe\\libraries\\SPI\\src",
         "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\build_Boris\\sketch\\4L60ePaddleShifters.ino.cpp",
         "-o",
         "F:\\_DATA\\Boris\\4L60ePaddleShifters\\build\\build_Boris\\sketch\\4L60ePaddleShifters.ino.cpp.o"
