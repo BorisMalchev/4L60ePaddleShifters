@@ -71,7 +71,7 @@ void showStartupLogo() {
 
         display.setFont(u8g2_font_helvB24_tr);
         int logoX = (128 - display.getStrWidth("Jeep")) / 2;
-        display.drawStr(logoX, 119, "Jeep");
+        display.drawStr(logoX, 118, "Jeep");
     } while (display.nextPage());
     delay(2500);
 }
@@ -196,7 +196,7 @@ void drawUi() {
     // Center the larger gear number in its own row.
     display.setFont(u8g2_font_logisoso18_tn);
     if (currentGear[0] == '-') {
-        display.drawHLine(57, 28, 14);
+        display.drawHLine(57, 37, 14);
     } else {
         int gearX = (128 - display.getStrWidth(currentGear)) / 2;
         display.drawStr(gearX, 37, currentGear);
