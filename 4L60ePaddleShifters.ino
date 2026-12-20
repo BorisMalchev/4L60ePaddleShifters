@@ -118,44 +118,16 @@ void dp() {
     } while (display.nextPage());
 }
 
-void drawAngleCross(int cx, int cy, float degrees, bool pitchAxis) {
-    const int arm = 19;
-    display.drawHLine(cx - arm, cy, arm * 2 + 1);
-    display.drawVLine(cx, cy - arm, arm * 2 + 1);
-    display.drawVLine(cx - arm, cy - 3, 7);
-    display.drawVLine(cx + arm, cy - 3, 7);
-    display.drawHLine(cx - 3, cy - arm, 7);
-    display.drawHLine(cx - 3, cy + arm, 7);
-
-    float angle = degrees * PI / 180.0f;
-    // Screen Y increases downward. Keep the existing roll direction.
-    float ux = cos(angle), uy = sin(angle);
-    int tipX = round(cx + 16 * ux);
-    int tipY = round(cy + 16 * uy);
-    int tailLength = pitchAxis ? 12 : 16;
-    int tailX = round(cx - tailLength * ux);
-    int tailY = round(cy - tailLength * uy);
-    display.drawLine(tailX, tailY, tipX, tipY);
-    display.drawLine(tipX, tipY, round(cx + 9 * ux - 4 * uy), round(cy + 9 * uy + 4 * ux));
-    display.drawLine(tipX, tipY, round(cx + 9 * ux + 4 * uy), round(cy + 9 * uy - 4 * ux));
-    if (!pitchAxis) {
-        display.drawLine(tailX, tailY, round(cx - 9 * ux - 4 * uy), round(cy - 9 * uy + 4 * ux));
-        display.drawLine(tailX, tailY, round(cx - 9 * ux + 4 * uy), round(cy - 9 * uy - 4 * ux));
-    }
-    display.drawDisc(cx, cy, 2);
-}
-
 void drawDegreeReading(int centerX, int baseline, float degrees) {
-    display.setFont(u8g2_font_6x13_tr);
-    display.setCursor(0, 0);
-    // Format for centering the numeric value and degree mark.
+    display.setFont(u8g2_font_logisoso18_tn);
     char number[16];
     dtostrf(degrees, 1, 1, number);
     int width = display.getStrWidth(number);
     int x = centerX - (width + 6) / 2;
     display.drawStr(x, baseline, number);
-    display.drawCircle(x + width + 3, baseline - 8, 2);
+    display.drawCircle(x + width + 3, baseline - 15, 2);
 }
+
 void drawUi() {
     const int dotCount = 10;
     int litDots = 0;
@@ -164,45 +136,38 @@ void drawUi() {
     }
     bool shiftAlert = engineRpm >= shiftRpm;
 
-    display.drawRFrame(0, 0, 128, 128, 5);
     for (int i = 0; i < dotCount; ++i) {
         int x = 10 + i * 12;
         bool filled = shiftAlert ? frameBlinkOn : i < litDots;
-        if (filled) display.drawDisc(x, 10, 4);
-        else display.drawCircle(x, 10, 4);
+        if (filled) display.drawDisc(x, 9, 4);
+        else display.drawCircle(x, 9, 4);
     }
-    display.drawHLine(1, 17, 126);
-    display.setFont(u8g2_font_6x13_tr);
-    // Center the larger gear number in its own row.
-    display.setFont(u8g2_font_logisoso18_tn);
+
+    // Large gear number beneath the RPM dots.
+    display.setFont(u8g2_font_logisoso24_tn);
     if (currentGear[0] == '-') {
-        display.drawHLine(57, 37, 14);
+        display.setFont(u8g2_font_6x13_tr);
+        int x = (128 - display.getStrWidth(currentGear)) / 2;
+        display.drawStr(x, 51, currentGear);
     } else {
-        int gearX = (128 - display.getStrWidth(currentGear)) / 2;
-        display.drawStr(gearX, 37, currentGear);
+        int x = (128 - display.getStrWidth(currentGear)) / 2;
+        display.drawStr(x, 55, currentGear);
     }
+
     display.setFont(u8g2_font_6x13_tr);
-    display.drawHLine(1, 38, 126);
+    display.drawStr(17, 81, "PITCH");
+    display.drawStr(85, 81, "ROLL");
+    drawDegreeReading(32, 105, pitch);
+    drawDegreeReading(96, 105, roll);
 
-    display.drawStr(17, 52, "PITCH");
-    display.drawStr(85, 52, "ROLL");
-    display.drawVLine(64, 39, 77);
-    drawAngleCross(32, 76, pitch, true);
-    drawAngleCross(96, 76, roll, false);
-
-    drawDegreeReading(32, 112, pitch);
-    drawDegreeReading(96, 112, roll);
-    display.drawHLine(1, 117, 126);
-    display.setCursor(7, 127);
-    display.print("TEMP ");
-    if (temperature == DEVICE_DISCONNECTED_C) display.print("ERROR");
-    else {
-        display.print(temperature, 1);
-        display.print(" C");
+    display.setFont(u8g2_font_6x13_tr);
+    char tempText[24];
+    if (temperature == DEVICE_DISCONNECTED_C) {
+        snprintf(tempText, sizeof(tempText), "TEMP ERROR");
+    } else {
+        char value[12];
+        dtostrf(temperature, 1, 1, value);
+        snprintf(tempText, sizeof(tempText), "TEMP %s C", value);
     }
+    display.drawStr((128 - display.getStrWidth(tempText)) / 2, 124, tempText);
 }
-
-
-
-
-
